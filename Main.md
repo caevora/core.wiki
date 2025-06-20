@@ -11,10 +11,14 @@ Right-click outer containers and set them to `BORDER`
 
 For any inner labels, set to `FULL`
 
+Your 'health geyser bars' and 'affliction geyser bar' populate over the top of each other in bottom middle of window, you will need to move the containers and adjust to see both manually.
+
+See Image:
+![image](https://github.com/user-attachments/assets/c7495cd8-6f7f-41d1-8f97-fd7d97ed37a5)
+
 Once configured, your interface will be fully functional and intuitive.
 
 Example Image:
-
 ![image](https://github.com/user-attachments/assets/d17ca674-af79-4c15-9009-4396b33b4929)
 
 
