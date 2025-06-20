@@ -117,7 +117,7 @@ Always run `configure` after first installation.
 Only run 'set aff prios' once after first install, or if you need a hard reset of your serverside affliction priorities list
 Customize your system freely via the configuration panel or by editing the JSON
 
-*Always Restart Mudlet after major updates to ensure everything loads properly*
+*Always Restart Mudlet after major updates. configuration changes, or after first installation, to ensure everything loads properly*
 
 For questions, contributions, or bug reports, please visit the [Achaean System GitHub Repository](https://github.com/caevora/core).
 
